@@ -1,0 +1,73 @@
+<Window xmlns="https://github.com/avaloniaui"   
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="AvaloniaApplication6.Window2"
+        Title="Добавление заказа"
+        Background="White" FontFamily="Comic Sans MS">
+        <Grid RowDefinitions="*,*,*" ColumnDefinitions="*,*,*" ShowGridLines="True">
+                <StackPanel Grid.Column="0">
+                        <TextBlock  Margin="25,10,0,0" Foreground="Black" Text="Выбор клиента"></TextBlock>
+                        <AutoCompleteBox 
+                            
+                                Background="#76E383"
+                                BorderBrush="#76E383"
+                                Foreground="White"
+                                HorizontalAlignment="Left"
+                                Width="250"
+                                Margin="10 ,10,0,0"
+                                Name="box_name">
+                                
+                                
+                    
+                        </AutoCompleteBox>
+                        <TextBlock HorizontalAlignment="Center"  Foreground="Crimson" Name="error_name"></TextBlock>
+                        
+                  
+                </StackPanel>
+                <StackPanel Grid.Row="1" Grid.Column="0">
+                        <TextBlock Text="Время аренды"
+                                   Foreground="Black"
+                                   HorizontalAlignment="Left"
+                                   Margin="25,10,0,0"
+                                   Height="20" Width="100">
+                                
+                        </TextBlock>
+                        <MaskedTextBox  Background="#76E383"
+                                  BorderBrush="#76E383"
+                                  Foreground="White"
+                                  Margin="13,20,0,0"
+                                  Name="timer_aren"
+                                  Mask="00"
+                        >
+                        </MaskedTextBox>
+                        <TextBlock HorizontalAlignment="Center"  Foreground="Crimson" Name="error_time"></TextBlock>
+                </StackPanel>
+                <StackPanel Grid.Column="1" Grid.Row="0 ">
+                        <ListBox
+                                        Background="#76E383"
+                                        BorderBrush="#76E383"
+                                        Foreground="White"
+                                        Margin="30,50,0,0"
+                                        Name="box_usluga"
+                                        HorizontalAlignment="Left"
+                                        SelectionMode="Multiple"
+                                        >
+                        </ListBox>
+                        <TextBlock HorizontalAlignment="Center"  Foreground="Crimson" Name="error_uslugi"></TextBlock>
+                </StackPanel>
+            <Button Grid.Row="2" Grid.Column="2"
+                    Background="#76E383"
+                    BorderBrush="#76E383"
+                    Foreground="White"
+                    Margin="180,70,0,0"
+                    Height="30" Width="70"
+                    Click="Button_OnClick"
+                    Content="Создать"
+                    >
+                    
+            </Button>
+        </Grid>
+    
+</Window>

@@ -1,0 +1,157 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="1920" d:DesignHeight="1080"
+        x:Class="AvaloniaApplication6.Window1"
+        x:CompileBindings="False"
+        Title="Меню"
+		MinHeight="720" MinWidth="1080"
+        Background="White" FontFamily="Comic Sans MS">
+		<TabControl Margin="0,0,0,0" Grid.Column="1" Grid.Row="1">
+		
+		<TabItem IsVisible="True" Foreground="Black" Header="Главная">
+			<Grid >
+				<Grid.RowDefinitions>
+					<RowDefinition Height="auto"></RowDefinition>
+					<RowDefinition Height="*"></RowDefinition>
+				</Grid.RowDefinitions>
+				<Grid.ColumnDefinitions>
+					<ColumnDefinition Width="*"/>
+				</Grid.ColumnDefinitions>
+				<Rectangle Grid.Row="1"
+				Fill="#498C51"
+				Height="500" Width="700"
+				RadiusX="10" RadiusY="10"
+				HorizontalAlignment="Center" VerticalAlignment="Center"></Rectangle>
+				<Button Grid.Row="1" Grid.Column="0" Height="30" Width="70"
+				        HorizontalAlignment="Left"
+				        VerticalAlignment="Top"
+				        HorizontalContentAlignment="Center"
+				        Margin="0,15,0,0"
+				        Background="#76E383"
+				        BorderBrush="#76E383"
+				        Foreground="White"
+				        Content="Выход"
+				        Click="Button_Click"
+				/> 
+				<Image Grid.Row="1" Height="200" Width="150" Margin="0,0,500,300" 
+				       Name="asdg"></Image>
+				<TextBlock Grid.Row="1" HorizontalAlignment="Center" VerticalAlignment="Center"
+						   Text="Роль" Foreground="Black"></TextBlock>
+				<TextBlock Grid.Row="1" x:Name="nams" Background="#76E383" VerticalAlignment="Center" HorizontalAlignment="Center" Margin="0,0,0,200"></TextBlock>
+				<TextBlock Grid.Row="1" HorizontalAlignment="Center" VerticalAlignment="Center"
+						   Text="Имя" Margin="0, 0, 0, 400" Foreground="Black"></TextBlock>
+				<TextBlock Grid.Row="1" x:Name="rols" Background="#76E383" VerticalAlignment="Center" HorizontalAlignment="Center" Margin="0,100,0,0"></TextBlock>
+			</Grid>
+
+		</TabItem>
+		
+		<TabItem Foreground="Black" IsVisible="False" Name="adminka" Header="admin panel">
+			<Grid ShowGridLines="True" ColumnDefinitions="*,*,*" RowDefinitions="*,*,*">
+			<ListBox Grid.Row="1" Grid.Column="1" 
+			                     Background="#76E383"
+			                     BorderBrush="#76E383"
+			                     Foreground="White"
+			                     Margin="0, 0,0,0"
+			                     Height="600" Width="600"
+			                     HorizontalAlignment="Center"
+			                     SelectionMode="Single"
+			                     Name="Boxofinsert">
+				
+			</ListBox>
+			</Grid>
+		</TabItem>
+		<TabItem Foreground="Black"  IsVisible="False" Name="salerka" Header="seler panel" >
+			<Grid ShowGridLines="True" ColumnDefinitions="*,*,*" RowDefinitions="*,*,*">
+				
+					<WrapPanel Margin="10,30,0,0">
+					<TextBlock Text="Номер заказа" Margin="0,0,10,0" Height="20" Foreground="Black" Width="100" ></TextBlock>
+				<TextBox  Background="#76E383" 
+				          Height="10" Width="200" 
+				          HorizontalAlignment="Left" 
+				          Foreground="White" 
+				          Name="BoxOfNumberOrder"
+				          TextInput="BoxOfNumberOrder_OnTextInput"
+				          >
+					
+				</TextBox>
+					
+			<Button  HorizontalAlignment="Left"
+			         VerticalAlignment="Top"
+			         HorizontalContentAlignment="Center"
+			         Content="Создать заказ"
+			         Click="Button_OnClick"
+			         Margin="10,0,0,0"
+			         Background="#76E383"
+			         BorderBrush="#76E383"
+			         Foreground="White">
+				
+			</Button>
+						<TextBlock HorizontalAlignment="Center"
+						           VerticalAlignment="Top"
+						           Name="error_num_order" 
+						           Foreground="Crimson"
+						           Margin="10,0,0,0"
+						           Background="#76E383"
+						           >
+							
+						</TextBlock>
+						
+					</WrapPanel>
+				<Button Margin="10, 0,0,0"
+				        Background="#76E383"
+				        BorderBrush="#76E383"
+				        Foreground="White" 
+				        Content="Создать пользователя"
+				        Name="create_people"
+				        Height="30" Width="165"
+				        Click="Create_people_OnClick"
+				        >
+							
+				</Button>
+				
+				
+				<ListBox Grid.Row="0" Grid.Column="1" 
+				         Background="#76E383"
+				         BorderBrush="#76E383"
+				         Foreground="White"
+				         Margin="50, 100,0,0"
+				         Height="500" Width="500"
+				         HorizontalAlignment="Center"
+				         SelectionMode="Single"
+				         Name="Boxofvis">
+					
+				</ListBox>
+				<Button Grid.Row="0" Grid.Column="0" 
+				        Background="#76E383"
+				        BorderBrush="#76E383"
+				        Foreground="White"
+				        Name="Button_chek"
+				        Content="принять заказ"
+				        IsVisible="False"
+				        Margin="200,0,0,0"
+				        Height="30" Width="110"
+				        Click="Button_chek_OnClick">
+						
+					
+				</Button>
+				<Button Grid.Row="0" Grid.Column="0" 
+				        Background="#76E383"
+				        BorderBrush="#76E383"
+				        Foreground="White"
+				        Name="Button_close"
+				        IsVisible="False"
+				        Content="закрыть заказ"
+				        Margin="350,0,0,0"
+				        Height="30" Width="110"
+				        Click="Button_close_OnClick">
+						
+					
+				</Button>
+			</Grid>
+		</TabItem>
+			
+	</TabControl>
+	
+</Window>

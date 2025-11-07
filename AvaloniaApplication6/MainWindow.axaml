@@ -1,0 +1,109 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="1920" d:DesignHeight="1080"
+        x:Class="AvaloniaApplication6.MainWindow"
+		MinHeight="720" MinWidth="1080"
+        Title="Авторизация" Background="White" FontFamily="Comic Sans MS"
+		>
+
+	<Grid Background="White">
+		<Grid.RowDefinitions>
+			<RowDefinition Height="*"/>
+			<RowDefinition Height="Auto"/>
+			<RowDefinition Height="Auto"/>
+			<RowDefinition Height="Auto"/>
+			<RowDefinition Height="Auto"/>
+			<RowDefinition Height="Auto"/>
+			<RowDefinition Height="*"/>
+		</Grid.RowDefinitions>
+
+		<Grid.ColumnDefinitions>
+			<ColumnDefinition Width="*"/>
+			<ColumnDefinition Width="500"/>
+			<ColumnDefinition Width="*"/>
+		</Grid.ColumnDefinitions>
+
+		<Image Grid.Row="0" Grid.Column="1" Height="160"
+			   Source="C:\Users\sekibanki\source\repos\AvaloniaApplication6\AvaloniaApplication6\asset\logo.png"
+			   VerticalAlignment="Top"
+			   HorizontalAlignment="Center"
+			   Margin="0,0,0,0"/>
+
+		<Rectangle Grid.Row="1" Grid.RowSpan="5" Grid.Column="1"
+				   Fill="#498C51" Height="350"
+				   VerticalAlignment="Center"
+				   RadiusX="20" RadiusY="20"/>
+		
+		<TextBlock Grid.Row="1" Grid.Column="1" FontSize="35" 
+				   VerticalAlignment="Bottom"
+				   HorizontalAlignment="Center"
+				   Margin="0, 10, 0, 90"
+				   Text="Игора"
+				   Foreground="White"/>
+
+		<TextBlock Grid.Row="1" Grid.Column="1"
+				   Text="Login"
+				   VerticalAlignment="Bottom"
+				   HorizontalAlignment="Left"
+				   Margin="50,0,0, 60"
+				   Foreground="White"/>
+
+		<TextBox Grid.Row="1" Grid.Column="1"
+				 VerticalAlignment="Bottom"
+				 HorizontalAlignment="Center"
+				 Background="#76E383"
+				 Width="400" Height="30"
+				 BorderBrush="#76E383"
+				 Margin="0,0,0,20"
+				 x:Name="Loguser"/>
+		
+		<TextBlock Grid.Row="2" Grid.Column="1"
+				   Text="Password"
+				   VerticalAlignment="Bottom"
+				   HorizontalAlignment="Left"
+				   Margin="50,0,0,70"
+				   Foreground="White"/>
+		
+		<TextBox Grid.Row="2" Grid.Column="1"
+				 VerticalAlignment="Bottom"
+				 HorizontalAlignment="Center"
+				 Background="#76E383"
+				 Width="400" Height="30"
+				 BorderBrush="#76E383"
+				 Margin="0,0,0,30"
+				 PasswordChar="*"
+				 x:Name="Passuser"/>
+		
+		<ToggleButton Grid.Row="2" Grid.Column="1"
+					  Margin="460, 5, 0, 0"
+					  Height="30"
+					  Width="30"
+					  Checked="ToggleButton_Checked_1"
+					  Unchecked="ToggleButton_Unchecked_2"
+			/>
+		
+		<Button Grid.Row="3" Grid.Column="1"
+				VerticalAlignment="Center"
+				HorizontalAlignment="Center"
+				HorizontalContentAlignment="Center"
+				Width="200" Height="40"
+				Content="Вход"
+				Background="#76E383"
+				BorderBrush="#76E383"
+				Foreground="White"
+				Margin="0,20,0,0"
+				Click="Button_Click"
+				/>
+		<TextBlock Grid.Row="4" Grid.Column="1"
+			VerticalAlignment="Bottom"
+			HorizontalAlignment="Center"
+			x:Name="texter" 
+			Foreground="Red"
+			Margin="0, 0, 0, 0"/>
+		
+	</Grid>
+	
+	
+</Window>
